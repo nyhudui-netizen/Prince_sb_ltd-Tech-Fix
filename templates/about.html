@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Gadgets_Repair</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body class="page-background">
+  <header>
+    <nav>
+      <a href="{{ url_for('home') }}" title="Go to home page">
+        <img src="{{ url_for('static', filename='images/logo.jpg') }}" alt="Gadgets_Repair" class="logo">
+      </a>
+      <div class="nav-links">
+        <ul>
+          <li><a href="{{ url_for('home') }}">HOME</a></li>
+          <li><a href="{{ url_for('about') }}" class="active">ABOUT</a></li>
+          <li><a href="{{ url_for('contact') }}">CONTACT</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="text-box">
+      <h1>About Us</h1>
+      <p>Learn more about who we are and what we do.</p>
+    </div>
+  </header>
+
+  <section class="about-content">
+    <h2>Who We Are</h2>
+    <p>Gadgets Repair is a locally owned electronics repair business that specializes in fixing mobile phones, laptops, and home gadgets. We take pride in fast, reliable, and affordable service ensuring your devices are back in action in no time.</p>
+
+    <h2>Our Mission</h2>
+    <p>To provide high-quality repair services while delivering excellent customer satisfaction through honesty and expertise.</p>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Gadgets_Repair | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

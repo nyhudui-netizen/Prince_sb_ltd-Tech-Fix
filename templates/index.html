@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Gadgets_Repair</title>
+
+  <!-- FIXED CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;600&display=swap" rel="stylesheet" />
+
+  <style>
+    .services-section {
+      padding: 50px 20px;
+      text-align: center;
+      background-color: #0000FF;
+    }
+    .services-section h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      font-weight: 600;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      justify-items: center;
+    }
+    .service-card {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      width: 240px;
+      transition: transform 0.2s ease-in-out;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+    .service-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body class="home-page">
+  <header class="header">
+    <nav>
+      <img src="{{ url_for('static', filename='images/logo.jpg') }}" alt="Gadgets_Repair Logo" class="logo">
+      <div class="nav-links">
+        <ul>
+         <a href="{{ url_for('home') }}">HOME</a>
+         <a href="{{ url_for('about') }}">ABOUT</a>
+         <a href="{{ url_for('contact') }}">CONTACT</a>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="text-box">
+      <h1>Prince Gadgets Repair</h1>
+      <p>We are the best when it comes to fixing gadgets.<br>Available 24/7 — every day of the week.</p>
+      <a href="https://www.google.com/maps/place/6+Gertrude+Street,+Vanderbijlpark+S.E.7" 
+         class="vist-btn" 
+         target="_blank">
+         Visit us at 6 Gertrude Street, Vanderbijlpark S.E.7
+      </a>
+    </div>
+  </header>
+
+  <!-- Phone Repairs -->
+  <section class="services-section">
+    <h2>Phone Repairs</h2>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <img src="{{ url_for('static', filename='images/Screen.jpeg') }}">
+        <h3>iPhone Screen Replacement</h3>
+        <p>R1200</p>
+      </div>
+
+      <div class="service-card">
+        <img src="{{ url_for('static', filename='images/battery.jpeg') }}">
+        <h3>Samsung Battery Replacement</h3>
+        <p>R900</p>
+      </div>
+
+      <div class="service-card">
+        <img src="{{ url_for('static', filename='images/charging.jpeg') }}">
+        <h3>Huawei Charging Port Repair</h3>
+        <p>R700</p>
+      </div>
+
+      <div class="service-card">
+        <img src="{{ url_for('static', filename='images/display.jpeg') }}">
+        <h3>Nokia Display Fix</h3>
+        <p>R650</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Laptop Repairs -->
+  <section class="services-section">
+    <h2>Laptop Repairs</h2>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <img src="{{ url_for('static', filename='images/Lenovo.jpeg') }}">
+        <h3>Lenovo Screen Replacement</h3>
+        <p>R800</p>
+      </div>
+
+      <div class="service-card">
+        <img src="{{ url_for('static', filename='images/keyboard.jpeg') }}">
+        <h3>HP Keyboard Repair</h3>
+        <p>R650</p>
+      </div>
+
+      <div class="service-card">
+        <img src="{{ url_for('static', filename='images/dell.jpeg') }}">
+        <h3>Dell Battery Replacement</h3>
+        <p>R950</p>
+      </div>
+
+      <div class="service-card">
+        <img src="{{ url_for('static', filename='images/motherboard.jpeg') }}">
+        <h3>Acer Motherboard Service</h3>
+        <p>R1100</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p><strong>Gadgets Repair</strong> | 6 Gertrude Street, Vanderbijlpark S.E.7 | Phone: +27 687563360</p>
+    <p>Follow us:
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">Twitter</a>
+    </p>
+    <p>&copy; <span id="year"></span> Gadgets_Repair</p>
+  </footer>
+
+  <!-- FIXED JS -->
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
